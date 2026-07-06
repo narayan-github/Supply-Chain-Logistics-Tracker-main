@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: ingestion-config   # Name of configmap (will be used in deployment)
+
+data:
+  # Non-sensitive configuration values
+  ADLS_CONTAINER_NAME: bronze   # ADLS container name (used in code to read/write data)
+  LOG_LEVEL: INFO               # Future logging control

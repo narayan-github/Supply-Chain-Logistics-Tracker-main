@@ -1,0 +1,31 @@
+warehouse_id,warehouse_name,warehouse_type,region,country,city,capacity_units,current_utilisation_pct,operating_cost_per_day,is_active,lat,lon
+WH001,Warehouse 1,Distribution Center,North America,JP,City1,37098,45.4,38141.2,True,16.764027,-140.465196
+WH002,Warehouse 2,Distribution Center,Europe,CN,City2,71237,71.5,30256.03,False,-31.342719,26.779705
+WH003,Warehouse 3,Distribution Center,Europe,AU,City3,49597,49.2,14689.12,True,-46.712664,-36.02181
+WH004,Warehouse 4,Cold Storage,Asia Pacific,FR,City4,39671,85.7,37837.93,True,66.505049,-36.439687
+WH005,Warehouse 5,Regional Hub,Asia Pacific,FR,City5,52400,69.8,36705.73,True,25.964231,81.920502
+WH006,Warehouse 6,Distribution Center,Europe,UK,City6,54823,49.2,33605.8,True,-38.854967,-43.41879
+WH007,Warehouse 7,Cold Storage,North America,FR,City7,88227,41.8,37810.71,True,0.093828,-69.015652
+WH008,Warehouse 8,Regional Hub,Europe,BR,City8,12331,45.8,6444.51,True,-7.848578,-130.143418
+WH009,Warehouse 9,Regional Hub,Asia Pacific,CN,City9,90909,64.4,44810.74,False,-41.426693,-108.110904
+WH010,Warehouse 10,Regional Hub,Middle East,JP,City10,81622,59.6,31258.98,True,-31.488301,149.261282
+WH011,Warehouse 11,Regional Hub,Latin America,UK,City11,11175,89.4,11877.86,True,42.970317,-23.35201
+WH012,Warehouse 12,Distribution Center,Latin America,AU,City12,83104,98.7,28810.15,True,28.436843,-115.634477
+WH013,Warehouse 13,Regional Hub,Asia Pacific,BR,City13,19621,50.3,12117.1,True,63.996071,112.755882
+WH014,Warehouse 14,Cold Storage,Middle East,DE,City14,71542,93.0,44173.34,True,49.417015,2.298865
+WH015,Warehouse 15,Fulfillment Center,Europe,BR,City15,26174,67.2,40038.19,True,17.862796,-3.418288
+WH016,Warehouse 16,Distribution Center,Asia Pacific,JP,City16,36385,34.0,44510.43,True,-48.865051,-4.202861
+WH017,Warehouse 17,Distribution Center,Middle East,DE,City17,21828,75.5,47608.19,True,-25.542638,111.729912
+WH018,Warehouse 18,Cross-Dock,Europe,CA,City18,95422,43.9,19027.23,True,-3.046989,5.272752
+WH019,Warehouse 19,Distribution Center,Europe,CN,City19,13392,53.3,31473.89,True,16.497215,-147.842748
+WH020,Warehouse 20,Distribution Center,Europe,UK,City20,9117,89.3,8188.58,True,-23.797956,-4.37565
+WH021,Warehouse 21,Regional Hub,Europe,FR,City21,80525,62.6,40307.87,False,-35.246711,-120.920756
+WH022,Warehouse 22,Cross-Dock,Asia Pacific,AU,City22,58883,62.2,37808.41,True,-52.120352,68.464077
+WH023,Warehouse 23,Distribution Center,Europe,CN,City23,29931,67.0,11308.2,True,-23.789131,-75.058066
+WH024,Warehouse 24,Distribution Center,Latin America,CA,City24,17833,33.5,49967.71,True,65.969513,127.910095
+WH025,Warehouse 25,Fulfillment Center,Europe,AU,City25,68653,63.2,43909.27,True,-38.597174,-149.353386
+WH026,Warehouse 26,Cross-Dock,Asia Pacific,IN,City26,42388,59.2,48079.29,False,-39.876413,-60.987652
+WH027,Warehouse 27,Distribution Center,Middle East,CA,City27,12989,81.6,7572.44,False,5.37055,105.815968
+WH028,Warehouse 28,Fulfillment Center,North America,CA,City28,15500,88.7,8083.46,True,27.777632,-79.438831
+WH029,Warehouse 29,Distribution Center,Middle East,CN,City29,80880,71.0,32872.17,False,25.458511,19.568077
+WH030,Warehouse 30,Cold Storage,Asia Pacific,CN,City30,92782,79.4,15740.87,False,-42.985823,43.650237

@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: ingestion-deployment   # Deployment name
+
+spec:
+  replicas: 1                 # 1 pod will run(single ingestion job)
+
+  selector:
+    matchLabels:
+      app: ingestion-app
+
+  template:
+    metadata:
+      labels:
+        app: ingestion-app
+
+    spec:
+      containers:
+        - name: ingestion-container
+
+          # IMPORTANT: Docker image added here (build and push to Docker Hub first)
+          image: dpk2026/logistics-ingestion:v1
+
+          # Environment variables from Secret + ConfigMap
+          env:
+            # From Secret (sensitive data)
+            - name: ADLS_CONNECTION_STRING
+              valueFrom:
+                secretKeyRef:
+                  name: adls-credentials
+                  key: connection-string
+
+            # From ConfigMap (non-sensitive data)
+            - name: ADLS_CONTAINER_NAME
+              valueFrom:
+                configMapKeyRef:
+                  name: ingestion-config
+                  key: ADLS_CONTAINER_NAME
+
+          # ⚙️ Resource limits (important for Kubernetes scheduling)
+          resources:
+            requests:
+              memory: "128Mi"
+              cpu: "250m"
+            limits:
+              memory: "128Mi"
+              cpu: "250m"
+
+          # Liveness Probe (check if container is alive)
+          livenessProbe:
+            exec:
+              command:
+                - pgrep
+                - python
+            initialDelaySeconds: 10
+            periodSeconds: 10
